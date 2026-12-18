@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sameermaravi23.github.io/sameerportfolio.github.io/sitemap.xml

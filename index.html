@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sameer Maravi — Graphic Designer</title>
+<meta name="claude:search" content="Personal portfolio website of a graphic designer: hero with a 3D avatar, services list, about and experience, design and AI tools, a portfolio where websites sit in browser frames, apps in phone frames and decks as slides, a work process and a contact form. Warm beige and dark brown sections with an amber accent, restrained editorial styling.">
+<meta name="description" content="Sameer Maravi is a graphic designer with 2+ years of experience in pitch decks, brand identity, websites, app UI and social media creatives.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sameermaravi23.github.io/sameerportfolio.github.io/">
+<link rel="canonical" href="https://sameermaravi23.github.io/sameerportfolio.github.io/">
+<meta property="og:title" content="Sameer Maravi — Graphic Designer">
+<meta property="og:description" content="I turn ideas into clear, simple design.">
+<meta property="og:image" content="https://sameermaravi23.github.io/sameerportfolio.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4F1E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231A120A'/%3E%3Ctext x='16' y='21.5' font-size='13' font-family='sans-serif' font-weight='700' fill='%23F4F1E8' text-anchor='middle'%3ESM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Inter:wght@400;500;600&family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('sm-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#home" aria-label="Sameer Maravi, home">Sameer Maravi</a>
+    <nav aria-label="Primary">
+      <ul class="links" id="links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-r">
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn solid sm d-only" href="#contact">Let's talk</a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu" hidden>
+  <ul>
+    <li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <p><a href="mailto:sameermaravi241@gmail.com">sameermaravi241@gmail.com</a><br>+91 93022 12818</p>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero light" id="home">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <p class="status"><span class="dot" aria-hidden="true"></span>Available for freelance and full-time work</p>
+    <h1>I'm <span class="hl">Sameer Maravi</span>, a graphic designer.</h1>
+    <p class="lead">I turn ideas into clear, simple design.</p>
+    <div class="row">
+      <a class="btn solid" href="#work">View work</a>
+      <a class="btn line" href="assets/resume/Sameer-Maravi-Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+    </div>
+  </div>
+  <div class="wrap"><dl class="stats" id="stats"></dl></div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="sec dark" id="work">
+  <div class="wrap">
+    <header class="head split">
+      <div><p class="eyebrow">Selected work</p><h2>Let's have a look at <span class="hl">my portfolio</span></h2></div>
+      <div class="tabs" id="filters" role="group" aria-label="Filter work"></div>
+    </header>
+    <div id="groups"></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec light" id="services">
+  <div class="wrap two">
+    <header class="head side">
+      <p class="eyebrow">Services</p>
+      <h2>How I bring <span class="hl">ideas to life</span></h2>
+      <p>Pick one, or combine a few.</p>
+    </header>
+    <ol class="svc" id="acc"></ol>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec dark" id="about">
+  <div class="wrap">
+    <div class="about">
+      <figure class="about-art rv">
+        <img src="assets/img/avatar-tools.webp" width="800" height="945" loading="lazy" alt="3D illustration of Sameer surrounded by the tools he uses: Figma, Framer, WordPress, Gemini, Poe AI, ChatGPT, Claude and Canva">
+      </figure>
+      <div class="about-copy rv">
+        <p class="eyebrow">About</p>
+        <h2>Who is <span class="hl">Sameer Maravi?</span></h2>
+        <p class="big">I'm a graphic designer with 2+ years of experience.</p>
+        <p>I design pitch decks, social media posts, websites, logos and brand visuals. I also build websites and software with AI tools.</p>
+        <div class="row">
+          <a class="btn line" href="assets/resume/Sameer-Maravi-Resume.pdf" target="_blank" rel="noopener">Download CV</a>
+          <span class="sign" aria-label="Signature: Sameer Maravi">Sameer Maravi</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cv">
+      <div class="rv">
+        <h3 class="cv-h">Experience</h3>
+        <div id="job"></div>
+      </div>
+      <div class="rv">
+        <h3 class="cv-h">Education</h3>
+        <ul class="edu" id="edu"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLS ============ -->
+<section class="sec light toolsec" id="tools">
+  <div class="wrap">
+    <header class="head split">
+      <div><p class="eyebrow">Toolkit</p><h2>The tools <span class="hl">behind my designs</span></h2></div>
+      <p class="side-note">Design tools for the craft. AI tools to build faster.</p>
+    </header>
+    <div class="toolgroups" id="tools-list"></div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="sec light" id="process">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow">Process</p>
+      <h2>The way I <span class="hl">design</span></h2>
+    </header>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec dark" id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-intro rv">
+        <p class="eyebrow">Contact</p>
+        <h2>Have a project <span class="hl">in mind?</span></h2>
+        <p>Tell me what you need and when. I'll reply with a quote.</p>
+        <dl class="cinfo">
+          <div><dt>Email</dt><dd><a href="mailto:sameermaravi241@gmail.com">sameermaravi241@gmail.com</a> <button class="copy" id="copyMail" type="button">Copy</button></dd></div>
+          <div><dt>Phone / WhatsApp</dt><dd><a href="tel:+919302212818">+91 93022 12818</a></dd></div>
+          <div><dt>Location</dt><dd>Bhopal, India</dd></div>
+        </dl>
+        <ul class="socials" id="cSocials"></ul>
+      </div>
+
+      <form class="form rv" id="form" novalidate>
+        <div class="f2">
+          <label><span>Name <b>*</b></span><input name="name" required autocomplete="name"></label>
+          <label><span>Email <b>*</b></span><input name="email" type="email" required autocomplete="email"></label>
+          <label><span>Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+          <label><span>Service</span><select name="service" id="svcSelect"><option value="">Select</option></select></label>
+          <label class="full"><span>Budget</span>
+            <select name="budget"><option value="">Select (optional)</option><option>Under ₹10,000</option><option>₹10,000 – ₹25,000</option><option>₹25,000 – ₹50,000</option><option>₹50,000+</option><option>Not sure yet</option></select>
+          </label>
+          <label class="full"><span>Project details <b>*</b></span><textarea name="message" rows="5" required></textarea></label>
+        </div>
+        <p class="ferr" id="ferr" role="alert"></p>
+        <div class="row">
+          <button class="btn amber" type="submit" data-via="email">Send by email</button>
+          <button class="btn line" type="submit" data-via="whatsapp">Send on WhatsApp</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot light">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-name">Sameer Maravi</p>
+      <p>Graphic Designer, Bhopal, India</p>
+    </div>
+    <nav aria-label="Footer"><ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+    <ul class="foot-c"><li><a href="mailto:sameermaravi241@gmail.com">sameermaravi241@gmail.com</a></li><li><a href="tel:+919302212818">+91 93022 12818</a></li></ul>
+  </div>
+  <div class="wrap bar"><p>© 2026 Sameer Maravi</p><a href="#home">Back to top</a></div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbT" hidden>
+  <div class="lb-panel">
+    <div class="lb-top">
+      <div><h3 id="lbT"></h3><p id="lbM"></p></div>
+      <button class="lb-x" type="button" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="lb-stage">
+      <button class="lb-n prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <div class="lb-view"><img id="lbImg" alt=""></div>
+      <button class="lb-n next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <div class="lb-foot"><span class="lb-c" id="lbC" aria-live="polite"></span><div class="lb-thumbs" id="lbThumbs"></div></div>
+    <p class="lb-d" id="lbD"></p>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
